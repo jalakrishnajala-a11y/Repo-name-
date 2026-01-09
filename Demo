@@ -1,0 +1,34 @@
+# College Event & Workshop Management System
+
+# Event structure using dictionary
+events = [
+    {"eventId": 101, "eventName": "TechFest", "eventDate": "10-02-2026", "eventType": "Event"},
+    {"eventId": 102, "eventName": "AI_Workshop", "eventDate": "15-02-2026", "eventType": "Workshop"},
+    {"eventId": 103, "eventName": "Hackathon", "eventDate": "20-02-2026", "eventType": "Event"}
+]
+
+# Student structure using dictionary
+students = [
+    {"studentId": 1, "studentName": "Srujan", "eventId": 101},
+    {"studentId": 2, "studentName": "Rohit", "eventId": 102},
+    {"studentId": 3, "studentName": "Anjali", "eventId": 103}
+]
+
+ec = len(events)     # event count
+sc = len(students)   # student count
+
+print("\n----- College Event & Workshop Management System -----\n")
+
+# Display Events
+print("Available Events / Workshops:")
+print("ID   Name           Date         Type")
+for e in events:
+    print(f"{e['eventId']}  {e['eventName']}  {e['eventDate']}  {e['eventType']}")
+
+# Display Registered Students
+print("\nRegistered Students:")
+print("StudentID  Name      EventID")
+for s in students:
+    print(f"{s['studentId']}         {s['studentName']}     {s['eventId']}")
+
+print("\nSystem executed successfully.")
